@@ -22,10 +22,9 @@
 ## 3. Determine the prime number in input and print number only once (Bonus)
 
 ### To determine a number is a prime number, we need to know if the string is a number, then judge if it is prime.
-<br/>
-The classes to determine if it is a prime number:
+The classes to determine if it is a prime number:<br/>
 ![](https://github.com/JiaqingLyu/CS5590_Big-data-programming/blob/master/ICP2/Documents/ques3_1.png)
-The reducer class to print prime numbers and mark as 1 and 0;
+The reducer class to print prime numbers and mark as 1 and 0;<br/>
 ![](https://github.com/JiaqingLyu/CS5590_Big-data-programming/blob/master/ICP2/Documents/ques3_2.png)
 
 ### The result of the question:
