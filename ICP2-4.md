@@ -12,5 +12,5 @@ Then use the class Stream to do the word count of the 10 files, here is one of t
 Firstly run the code;<br/>
 Then run the cmd and use NetCat to build a socket link to use TCP: nc -l -p 9999;<br/>
 Then we can write text into commander and the function will do wordcount
-![](https://github.com/JiaqingLyu/CS5590_Big-data-programming/blob/master/ICP2_4/ScreenShots/1.2.jpg)
+![](https://github.com/JiaqingLyu/CS5590_Big-data-programming/blob/master/ICP2_4/ScreenShots/2.jpg)
 
